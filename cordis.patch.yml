@@ -1,0 +1,6 @@
+# dsh-workflow-kit bundle layer.
+# One row mounts the bundle; the Host half then loads both features
+# (turn-prompt and session-link) from their own subdirectories.
+- insert:
+    - id: workflow-kit
+      name: 'dsh-workflow-kit'
